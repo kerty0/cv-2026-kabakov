@@ -1,0 +1,11 @@
+rank,filename,true,pred,p_true,p_pred,correct,why
+1,american_pit_bull_terrier_191.jpg,american_pit_bull_terrier,staffordshire_bull_terrier,0.1479,0.8434,False,качество: на темной собаке детали сливаются воедино
+2,american_pit_bull_terrier_1.jpg,american_pit_bull_terrier,staffordshire_bull_terrier,0.1978,0.8011,False,похожие породы: тело больше напоминает стаффордширского бультерьера
+3,staffordshire_bull_terrier_109.jpg,staffordshire_bull_terrier,american_pit_bull_terrier,0.2174,0.779,False,нетипичный вид: ракурс не позволяет увидеть деталей морды
+4,american_pit_bull_terrier_28.jpg,american_pit_bull_terrier,staffordshire_bull_terrier,0.2253,0.7674,False,похожие породы: морда больше напоминает стаффордширского бультерьера
+5,staffordshire_bull_terrier_58.jpg,staffordshire_bull_terrier,american_pit_bull_terrier,0.3179,0.6799,False,похожие породы: морда больше напоминает американского питбультерьера
+6,staffordshire_bull_terrier_128.jpg,staffordshire_bull_terrier,american_pit_bull_terrier,0.354,0.6445,False,нетипичный вид: ракурс не позволяет увидеть деталей морды
+7,american_pit_bull_terrier_20.jpg,american_pit_bull_terrier,staffordshire_bull_terrier,0.3867,0.6101,False,похожие породы: крупная голова и широкая морда напоминают стаффордширского бультерьера
+8,staffordshire_bull_terrier_186.jpg,staffordshire_bull_terrier,staffordshire_bull_terrier,0.5132,0.5132,True,правильно
+9,american_pit_bull_terrier_153.jpg,american_pit_bull_terrier,american_pit_bull_terrier,0.565,0.565,True,правильно
+10,american_pit_bull_terrier_125.jpg,american_pit_bull_terrier,american_pit_bull_terrier,0.5913,0.5913,True,правильно

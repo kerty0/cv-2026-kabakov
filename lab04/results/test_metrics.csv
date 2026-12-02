@@ -1,0 +1,13 @@
+class,precision,recall,f1,support,model
+Maine_Coon,0.9655,0.9655,0.9655,29,baseline
+Ragdoll,0.9655,0.9655,0.9655,29,baseline
+american_pit_bull_terrier,0.8125,0.8966,0.8525,29,baseline
+staffordshire_bull_terrier,0.88,0.7857,0.8302,28,baseline
+macro,0.9059,0.9033,0.9034,115,baseline
+accuracy,0.9043,0.9043,0.9043,115,baseline
+Maine_Coon,1.0,1.0,1.0,29,gradual_unfreeze6
+Ragdoll,1.0,1.0,1.0,29,gradual_unfreeze6
+american_pit_bull_terrier,0.8929,0.8621,0.8772,29,gradual_unfreeze6
+staffordshire_bull_terrier,0.8621,0.8929,0.8772,28,gradual_unfreeze6
+macro,0.9387,0.9387,0.9386,115,gradual_unfreeze6
+accuracy,0.9391,0.9391,0.9391,115,gradual_unfreeze6
